@@ -50,7 +50,7 @@ requests at the GitHub project: https://github.com/rpki-client/rpki-client-porta
 Professional support
 --------------------
 
-Rpki-client is mission-critical open-source software which protects the
+rpki-client is mission-critical open-source software which protects the
 safety and reliability of the global Internet routing system.
 
 Organisations wishing to establish a direct contractual relationship for
